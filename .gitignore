@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+history.json
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
